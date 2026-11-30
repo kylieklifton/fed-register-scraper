@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-27",
+  "total_documents": 137,
+  "by_type": {
+    "Notice": 109,
+    "Proposed Rule": 17,
+    "Rule": 10,
+    "Presidential Document": 1
+  },
+  "top_agencies": [
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 20
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 14
+    },
+    {
+      "agency": "Commerce Department",
+      "count": 13
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "count": 12
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 9
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 9
+    },
+    {
+      "agency": "Agriculture Department",
+      "count": 8
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 7
+    },
+    {
+      "agency": "Federal Aviation Administration",
+      "count": 7
+    },
+    {
+      "agency": "Energy Department",
+      "count": 6
+    },
+    {
+      "agency": "Interior Department",
+      "count": 6
+    },
+    {
+      "agency": "Treasury Department",
+      "count": 5
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Land Management Bureau",
+      "count": 5
+    },
+    {
+      "agency": "Federal Motor Carrier Safety Administration",
+      "count": 5
+    }
+  ],
+  "with_effective_date": 18,
+  "with_comment_deadline": 60,
+  "body_text_fetched": 137
+}

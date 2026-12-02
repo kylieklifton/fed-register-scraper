@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "total_documents": 45,
+  "by_type": {
+    "Notice": 42,
+    "Proposed Rule": 3
+  },
+  "top_agencies": [
+    {
+      "agency": "Interior Department",
+      "count": 22
+    },
+    {
+      "agency": "National Park Service",
+      "count": 20
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 5
+    },
+    {
+      "agency": "Commerce Department",
+      "count": 4
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 3
+    },
+    {
+      "agency": "Energy Department",
+      "count": 3
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 3
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 2
+    },
+    {
+      "agency": "National Institutes of Health",
+      "count": 2
+    },
+    {
+      "agency": "Land Management Bureau",
+      "count": 2
+    },
+    {
+      "agency": "Children and Families Administration",
+      "count": 2
+    },
+    {
+      "agency": "Federal Deposit Insurance Corporation",
+      "count": 1
+    },
+    {
+      "agency": "Industry and Security Bureau",
+      "count": 1
+    },
+    {
+      "agency": "Agriculture Department",
+      "count": 1
+    },
+    {
+      "agency": "Commodity Credit Corporation",
+      "count": 1
+    }
+  ],
+  "with_effective_date": 1,
+  "with_comment_deadline": 9,
+  "body_text_fetched": 45
+}

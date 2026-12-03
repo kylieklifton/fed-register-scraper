@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "total_documents": 68,
+  "by_type": {
+    "Notice": 50,
+    "Rule": 9,
+    "Proposed Rule": 6,
+    "Presidential Document": 3
+  },
+  "top_agencies": [
+    {
+      "agency": "Commerce Department",
+      "count": 9
+    },
+    {
+      "agency": "Agriculture Department",
+      "count": 8
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 6
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 6
+    },
+    {
+      "agency": "Justice Department",
+      "count": 5
+    },
+    {
+      "agency": "Drug Enforcement Administration",
+      "count": 5
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 5
+    },
+    {
+      "agency": "Food and Drug Administration",
+      "count": 5
+    },
+    {
+      "agency": "Energy Department",
+      "count": 4
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 4
+    },
+    {
+      "agency": "Federal Highway Administration",
+      "count": 4
+    },
+    {
+      "agency": "Executive Office of the President",
+      "count": 3
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 3
+    },
+    {
+      "agency": "Animal and Plant Health Inspection Service",
+      "count": 3
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 3
+    }
+  ],
+  "with_effective_date": 12,
+  "with_comment_deadline": 24,
+  "body_text_fetched": 68
+}

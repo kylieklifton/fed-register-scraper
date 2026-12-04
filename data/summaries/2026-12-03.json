@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "total_documents": 118,
+  "by_type": {
+    "Notice": 105,
+    "Rule": 7,
+    "Proposed Rule": 4,
+    "Presidential Document": 2
+  },
+  "top_agencies": [
+    {
+      "agency": "Commerce Department",
+      "count": 22
+    },
+    {
+      "agency": "Trade Representative, Office of United States",
+      "count": 14
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 12
+    },
+    {
+      "agency": "Interior Department",
+      "count": 11
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 10
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 8
+    },
+    {
+      "agency": "Land Management Bureau",
+      "count": 6
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 6
+    },
+    {
+      "agency": "Energy Department",
+      "count": 6
+    },
+    {
+      "agency": "International Trade Commission",
+      "count": 5
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 4
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 4
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 3
+    },
+    {
+      "agency": "Food and Drug Administration",
+      "count": 3
+    }
+  ],
+  "with_effective_date": 12,
+  "with_comment_deadline": 34,
+  "body_text_fetched": 118
+}

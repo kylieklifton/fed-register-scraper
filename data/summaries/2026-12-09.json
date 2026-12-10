@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "total_documents": 112,
+  "by_type": {
+    "Notice": 86,
+    "Rule": 16,
+    "Proposed Rule": 8,
+    "Presidential Document": 2
+  },
+  "top_agencies": [
+    {
+      "agency": "Interior Department",
+      "count": 28
+    },
+    {
+      "agency": "National Park Service",
+      "count": 26
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 15
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 11
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 10
+    },
+    {
+      "agency": "Federal Aviation Administration",
+      "count": 8
+    },
+    {
+      "agency": "Food and Drug Administration",
+      "count": 7
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 6
+    },
+    {
+      "agency": "Justice Department",
+      "count": 6
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 5
+    },
+    {
+      "agency": "U.S. Citizenship and Immigration Services",
+      "count": 5
+    },
+    {
+      "agency": "Energy Department",
+      "count": 5
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Commerce Department",
+      "count": 4
+    },
+    {
+      "agency": "Drug Enforcement Administration",
+      "count": 4
+    }
+  ],
+  "with_effective_date": 17,
+  "with_comment_deadline": 31,
+  "body_text_fetched": 112
+}

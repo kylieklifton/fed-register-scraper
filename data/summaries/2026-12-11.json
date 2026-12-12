@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "total_documents": 115,
+  "by_type": {
+    "Notice": 94,
+    "Rule": 16,
+    "Proposed Rule": 5
+  },
+  "top_agencies": [
+    {
+      "agency": "Commerce Department",
+      "count": 24
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 13
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 13
+    },
+    {
+      "agency": "Treasury Department",
+      "count": 9
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 9
+    },
+    {
+      "agency": "Energy Department",
+      "count": 9
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 9
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 8
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 7
+    },
+    {
+      "agency": "Justice Department",
+      "count": 6
+    },
+    {
+      "agency": "Foreign-Trade Zones Board",
+      "count": 6
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 4
+    },
+    {
+      "agency": "Antitrust Division",
+      "count": 4
+    },
+    {
+      "agency": "National Foundation on the Arts and the Humanities",
+      "count": 4
+    },
+    {
+      "agency": "Coast Guard",
+      "count": 3
+    }
+  ],
+  "with_effective_date": 18,
+  "with_comment_deadline": 31,
+  "body_text_fetched": 115
+}

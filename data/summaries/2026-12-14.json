@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-14",
+  "total_documents": 120,
+  "by_type": {
+    "Notice": 100,
+    "Rule": 10,
+    "Proposed Rule": 9,
+    "Presidential Document": 1
+  },
+  "top_agencies": [
+    {
+      "agency": "Commerce Department",
+      "count": 16
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 14
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 11
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 10
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 10
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "count": 8
+    },
+    {
+      "agency": "Federal Communications Commission",
+      "count": 7
+    },
+    {
+      "agency": "Energy Department",
+      "count": 7
+    },
+    {
+      "agency": "National Institutes of Health",
+      "count": 6
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "State Department",
+      "count": 4
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 4
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 4
+    },
+    {
+      "agency": "Defense Department",
+      "count": 4
+    },
+    {
+      "agency": "Centers for Disease Control and Prevention",
+      "count": 3
+    }
+  ],
+  "with_effective_date": 19,
+  "with_comment_deadline": 48,
+  "body_text_fetched": 120
+}

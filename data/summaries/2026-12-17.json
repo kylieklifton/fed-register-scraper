@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-17",
+  "total_documents": 113,
+  "by_type": {
+    "Notice": 95,
+    "Rule": 10,
+    "Proposed Rule": 7,
+    "Presidential Document": 1
+  },
+  "top_agencies": [
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 21
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 10
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 9
+    },
+    {
+      "agency": "Labor Department",
+      "count": 8
+    },
+    {
+      "agency": "Commerce Department",
+      "count": 8
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 7
+    },
+    {
+      "agency": "Food and Drug Administration",
+      "count": 6
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "count": 6
+    },
+    {
+      "agency": "Energy Department",
+      "count": 6
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Occupational Safety and Health Administration",
+      "count": 4
+    },
+    {
+      "agency": "Federal Reserve System",
+      "count": 4
+    },
+    {
+      "agency": "Small Business Administration",
+      "count": 4
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 3
+    },
+    {
+      "agency": "Education Department",
+      "count": 3
+    }
+  ],
+  "with_effective_date": 17,
+  "with_comment_deadline": 38,
+  "body_text_fetched": 113
+}

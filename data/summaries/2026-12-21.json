@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-21",
+  "total_documents": 117,
+  "by_type": {
+    "Notice": 93,
+    "Rule": 14,
+    "Proposed Rule": 10
+  },
+  "top_agencies": [
+    {
+      "agency": "Commerce Department",
+      "count": 23
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 15
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 12
+    },
+    {
+      "agency": "Food and Drug Administration",
+      "count": 11
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 11
+    },
+    {
+      "agency": "Transportation Department",
+      "count": 11
+    },
+    {
+      "agency": "Energy Department",
+      "count": 10
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 9
+    },
+    {
+      "agency": "International Trade Administration",
+      "count": 8
+    },
+    {
+      "agency": "Agriculture Department",
+      "count": 8
+    },
+    {
+      "agency": "Federal Communications Commission",
+      "count": 5
+    },
+    {
+      "agency": "International Trade Commission",
+      "count": 4
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 4
+    },
+    {
+      "agency": "State Department",
+      "count": 4
+    },
+    {
+      "agency": "Federal Transit Administration",
+      "count": 4
+    }
+  ],
+  "with_effective_date": 14,
+  "with_comment_deadline": 39,
+  "body_text_fetched": 117
+}

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-31",
+  "total_documents": 74,
+  "by_type": {
+    "Notice": 66,
+    "Rule": 6,
+    "Proposed Rule": 2
+  },
+  "top_agencies": [
+    {
+      "agency": "Energy Department",
+      "count": 7
+    },
+    {
+      "agency": "Justice Department",
+      "count": 7
+    },
+    {
+      "agency": "Small Business Administration",
+      "count": 6
+    },
+    {
+      "agency": "Commerce Department",
+      "count": 5
+    },
+    {
+      "agency": "Federal Energy Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Health and Human Services Department",
+      "count": 5
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "count": 5
+    },
+    {
+      "agency": "Interior Department",
+      "count": 4
+    },
+    {
+      "agency": "Homeland Security Department",
+      "count": 4
+    },
+    {
+      "agency": "Consumer Product Safety Commission",
+      "count": 4
+    },
+    {
+      "agency": "Federal Reserve System",
+      "count": 3
+    },
+    {
+      "agency": "Securities and Exchange Commission",
+      "count": 3
+    },
+    {
+      "agency": "Coast Guard",
+      "count": 3
+    },
+    {
+      "agency": "Health Resources and Services Administration",
+      "count": 3
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "count": 2
+    }
+  ],
+  "with_effective_date": 5,
+  "with_comment_deadline": 36,
+  "body_text_fetched": 74
+}
